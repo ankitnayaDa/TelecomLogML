@@ -1,0 +1,14 @@
+pandas==3.0.2
+numpy==2.4.4
+scikit-learn==1.8.0
+hdbscan==0.8.42
+spacy==3.8.14
+transformers==5.5.3
+sentence-transformers==5.4.0
+python-dotenv==1.2.2
+google-genai==1.72.0
+torch==2.11.0
+qdrant-client==1.17.1
+fastembed==0.8.0
+PyMuPDF==1.27.2.2
+joblib==1.5.3
